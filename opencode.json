@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "ai-game-developer": {
+      "enabled": true,
+      "headers": {
+        "Authorization": "Bearer agd_pk_EzbKVZG8aQTu84HIwisaiML1o3dolaNwHTDDxvHnQKU"
+      },
+      "type": "remote",
+      "url": "https://ai-game.dev/mcp/p/ad6b8d54"
+    }
+  }
+}
